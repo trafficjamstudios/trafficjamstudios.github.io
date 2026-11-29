@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traffic Jam Studios | Fun puzzle games from Queensland</title>
+<meta name="description" content="Traffic Jam Studios makes bright, easy-to-learn puzzle games. Our first game, Traffic Jam Puzzle, is a car block puzzle with 100 levels, Endless mode and power-ups.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url(fonts/ArchivoBlack-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Medium.ttf) format('truetype');font-weight:400 600;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Bold.ttf) format('truetype');font-weight:700 900;font-display:swap}
+:root{--blue:#1f5fe0;--deep:#0b2a6e;--ink:#14213d;--yellow:#ffd23f;--paper:#f4f7ff;--muted:#4a5675}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Archivo Black',sans-serif;font-size:19px}
+.brand img{width:38px;height:38px;border-radius:10px}
+nav{display:flex;gap:18px;font-weight:700;font-size:15px}
+nav a{text-decoration:none;opacity:.9}nav a:hover{opacity:1;text-decoration:underline}
+.hero{background:linear-gradient(160deg,#4f8cff,var(--blue) 45%,var(--deep));color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:84px}
+.kicker{display:inline-block;background:rgba(255,255,255,.16);border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,6vw,64px);text-shadow:0 5px 0 rgba(11,42,110,.6)}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:19px;max-width:520px;opacity:.95;margin:18px 0 28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:var(--ink);font-family:'Archivo Black',sans-serif;font-size:18px;padding:14px 24px;border-radius:16px;text-decoration:none;box-shadow:0 6px 0 #c99a00}
+.btn small{font-family:Poppins,sans-serif;font-weight:700;font-size:13px;background:var(--ink);color:#fff;border-radius:999px;padding:2px 10px}
+.phone{width:min(300px,80%);margin:0 auto;display:block;border-radius:34px;border:10px solid #0e1730;box-shadow:0 30px 60px rgba(5,15,40,.45);transform:rotate(3deg)}
+.road{height:22px;background:#2b2f3a;border-block:5px solid #fff;position:relative}
+.road::after{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:repeating-linear-gradient(90deg,var(--yellow) 0 30px,transparent 30px 56px)}
+section{padding:72px 0}
+.sec-head{max-width:680px;margin:0 0 36px}
+.sec-head h2{font-size:clamp(28px,4vw,40px)}
+.sec-head p{color:var(--muted);margin:12px 0 0}
+.game{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:#fff;border-radius:28px;padding:28px;box-shadow:0 10px 0 #dfe6f7}
+.game>img{width:140px;height:140px;border-radius:30px;box-shadow:0 8px 0 rgba(0,0,0,.12)}
+.game h3{font-size:30px}
+.game p{margin:8px 0 14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:#eef2fb;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.shots img{width:100%;border-radius:20px;box-shadow:0 8px 0 #dfe6f7;display:block}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat{background:#fff;border-radius:22px;padding:22px;box-shadow:0 6px 0 #dfe6f7}
+.feat b{font-size:30px;display:block;line-height:1;margin-bottom:10px}
+.feat h3{font-size:20px;margin-bottom:6px}
+.feat p{margin:0;color:var(--muted);font-size:16px}
+.contact{background:var(--ink);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.contact h2{font-size:clamp(26px,4vw,36px)}
+.contact p{opacity:.85;margin:10px 0 0}
+.contact a.btn{white-space:nowrap}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{font-weight:700}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:60px}.phone{width:230px;transform:none}
+ .shots{grid-template-columns:repeat(2,minmax(0,1fr))}.features{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
+@media(max-width:560px){nav{gap:12px;font-size:14px}.brand span{display:none}.game{grid-template-columns:1fr;text-align:left}.game>img{width:96px;height:96px;border-radius:22px}.features{grid-template-columns:1fr}section{padding:52px 0}.contact{padding:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="#top"><img src="img/icon.png" alt=""><span>Traffic Jam Studios</span></a>
+ <nav><a href="#games">Games</a><a href="privacy.html">Privacy</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="kicker">Indie game studio · Queensland, Australia</span>
+  <h1>Bright little puzzles that <span>clear your head.</span></h1>
+  <p>Traffic Jam Studios makes colourful, easy-to-learn puzzle games you can pick up for a minute or play for an hour. Our first game is Traffic Jam Puzzle.</p>
+  <a class="btn" href="#games">Traffic Jam Puzzle <small>Coming soon to Google Play</small></a>
+ </div>
+ <img class="phone" src="img/2-play.jpg" alt="Traffic Jam Puzzle gameplay: colourful cars parked on an 8 by 8 grid">
+</div></div>
+<div class="road" aria-hidden="true"></div>
+
+<section id="games"><div class="wrap">
+ <div class="sec-head"><h2>Our games</h2><p>Free to play, no account needed, and works offline.</p></div>
+ <div class="game">
+  <img src="img/icon.png" alt="Traffic Jam Puzzle app icon">
+  <div>
+   <h3>Traffic Jam Puzzle</h3>
+   <p>Drag colourful cars onto the parking lot. Fill a whole row or column and the cars drive away. Clear lanes back to back for big combos, drive through 10 worlds and see how far you can go.</p>
+   <div class="tags"><span>Block puzzle</span><span>100 levels</span><span>Endless mode</span><span>Offline</span><span>Android</span></div>
+  </div>
+ </div>
+ <div class="shots">
+  <img src="img/2-play.jpg" alt="A level in the Beach Cruise world" loading="lazy">
+  <img src="img/4-power-ups.jpg" alt="The Bulldozer power-up clearing a row" loading="lazy">
+  <img src="img/5-endless.jpg" alt="Endless mode chasing a high score" loading="lazy">
+  <img src="img/6-lucky-wheel.jpg" alt="The daily Lucky Wheel" loading="lazy">
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2>What's inside</h2></div>
+ <div class="features">
+  <div class="feat"><b>🚗</b><h3>100 levels, 10 worlds</h3><p>From City Streets to Moon Highway, every world brings new cars and a new soundtrack.</p></div>
+  <div class="feat"><b>🏆</b><h3>Endless and leaderboards</h3><p>No levels, no lives. Last as long as you can and chase the top spot.</p></div>
+  <div class="feat"><b>🚜</b><h3>Power-ups</h3><p>Tow a car, bulldoze a row or swap your pieces when the lot gets jammed.</p></div>
+  <div class="feat"><b>🎁</b><h3>Daily rewards</h3><p>A 7-day streak and a free Lucky Wheel spin every day for lives and coins.</p></div>
+  <div class="feat"><b>📶</b><h3>Plays offline</h3><p>No Wi-Fi needed. Progress is saved on your phone.</p></div>
+  <div class="feat"><b>👆</b><h3>Easy to learn</h3><p>A quick guided first level, no timers and no pressure.</p></div>
+ </div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+ <div class="contact">
+  <div><h2>Questions or feedback?</h2><p>Found a bug, stuck on a level or have an idea for a new world? We read every message.</p></div>
+  <a class="btn" href="mailto:trafficjamstudios123@gmail.com">Email us</a>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span>© 2026 Traffic Jam Studios. Operated by Peter Lawrence Quinn, Gold Coast, Queensland, Australia. ABN 16 012 610 916.</span>
+ <span><a href="privacy.html">Privacy policy</a> · <a href="mailto:trafficjamstudios123@gmail.com">trafficjamstudios123@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
