@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Big Send | Traffic Jam Studios</title>
+<meta name="description" content="Big Send is a free arcade collision game. Sprint down the lane, get low, brace at the right moment and win the hit. 80 levels, bosses, 2-player face-offs and a bonus arcade.">
+<link rel="icon" href="img/bigsend-favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url(fonts/ArchivoBlack-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Medium.ttf) format('truetype');font-weight:400 600;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Bold.ttf) format('truetype');font-weight:700 900;font-display:swap}
+:root{--maroon:#1d0b0e;--card:#2c1216;--ink:#fbeee6;--muted:#d5b7ae;--hot:#ffd23f;--red:#e8433a;--turf:#2f7a2b;--deep:#0b2a6e}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--maroon)}
+a{color:inherit}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Archivo Black',sans-serif;font-size:19px}
+.brand img{width:38px;height:38px;border-radius:10px}
+nav{display:flex;gap:18px;font-weight:700;font-size:15px}nav a{text-decoration:none}
+.hero{background:radial-gradient(circle at 70% 40%,#6a1f26,#2c1216 55%,#14070a);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:60px;padding-bottom:70px}
+.hero img.icon{width:96px;height:96px;border-radius:24px;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(46px,8vw,84px);color:var(--hot);text-shadow:4px 4px 0 var(--red),8px 8px 0 rgba(0,0,0,.35);transform:rotate(-2deg);margin:18px 0 6px}
+.hero p{font-size:19px;max-width:520px;color:var(--muted);margin:14px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--hot);color:var(--maroon);font-family:'Archivo Black',sans-serif;font-size:18px;padding:14px 24px;border-radius:16px;text-decoration:none;box-shadow:0 6px 0 #a87b00}
+.btn small{font-family:Poppins,sans-serif;font-weight:700;font-size:13px;background:var(--maroon);color:#fff;border-radius:999px;padding:2px 10px}
+.phone{width:min(290px,80%);margin:0 auto;display:block;border-radius:34px;border:10px solid #0c0406;box-shadow:0 30px 60px rgba(0,0,0,.55);transform:rotate(3deg)}
+.turf{height:26px;background:repeating-linear-gradient(90deg,#2f7a2b 0 60px,#378c32 60px 120px);border-top:5px solid #fff}
+section{padding:64px 0}
+.sec-head h2{font-size:clamp(28px,4vw,40px);color:var(--hot)}
+.sec-head p{color:var(--muted);margin:10px 0 30px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.shots img{width:100%;border-radius:20px;display:block;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat{background:var(--card);border-radius:22px;padding:22px}
+.feat b{font-size:30px;display:block;line-height:1;margin-bottom:10px}
+.feat h3{font-size:20px;margin-bottom:6px;color:var(--hot)}
+.feat p{margin:0;color:var(--muted);font-size:16px}
+.safe{background:#3a1a12;border-radius:22px;padding:22px 26px;color:var(--ink)}
+.safe h3{font-size:20px;margin-bottom:6px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}footer a{font-weight:700}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.phone{width:230px;transform:none}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.features{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.features{grid-template-columns:1fr}nav{gap:12px;font-size:14px}.brand span{display:none}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="index.html"><img src="img/icon.png" alt=""><span>Traffic Jam Studios</span></a>
+ <nav><a href="index.html#games">Games</a><a href="bigsend-privacy.html">Privacy</a><a href="mailto:trafficjamstudios123@gmail.com">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <div>
+  <img class="icon" src="img/bigsend-icon.png" alt="Big Send app icon">
+  <h1>Big Send</h1>
+  <p>Two players, a 20-metre lane and one big hit. Sprint, get low, brace at the perfect moment and win the collision. Free arcade fun with 80 levels, bosses and 2-player face-offs.</p>
+  <a class="btn" href="#">Big Send <small>Coming soon to Google Play</small></a>
+ </div>
+ <img class="phone" src="img/bigsend-2.jpg" alt="Big Send gameplay: two cartoon players colliding in the middle of a floodlit lane">
+</div></div>
+<div class="turf" aria-hidden="true"></div>
+
+<section><div class="wrap">
+ <div class="sec-head"><h2>Run it. Brace it. Send it.</h2><p>Tap to sprint, hold to get low, and hit BRACE when the ring turns green. Three judges score every hit.</p></div>
+ <div class="shots">
+  <img src="img/bigsend-1.jpg" alt="Home screen with your player and the next opponent" loading="lazy">
+  <img src="img/bigsend-2.jpg" alt="A big hit in the middle of the lane" loading="lazy">
+  <img src="img/bigsend-3.jpg" alt="Designing your own player" loading="lazy">
+  <img src="img/bigsend-4.jpg" alt="Two-player face-off on one phone" loading="lazy">
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2>What's inside</h2></div>
+ <div class="features">
+  <div class="feat"><b>🏟️</b><h3>80 levels, 8 worlds</h3><p>From the Backyard to the World Final, with a boss every 10th level.</p></div>
+  <div class="feat"><b>👕</b><h3>Make your player</h3><p>Pick your name, look, kit, number, headgear and boots.</p></div>
+  <div class="feat"><b>💪</b><h3>Train and boost</h3><p>Seven skills to train and eight boosts, from Sprint spikes to the Lucky coin.</p></div>
+  <div class="feat"><b>👥</b><h3>2-player face-off</h3><p>Two players on one phone, each with their own screen and buttons.</p></div>
+  <div class="feat"><b>📨</b><h3>Challenge a mate</h3><p>Score a hit out of 100 and send your mate a code to beat it.</p></div>
+  <div class="feat"><b>🎁</b><h3>Daily rewards and arcade</h3><p>A daily streak, a rewards wheel and four bonus arcade games.</p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="safe"><h3>It's a game, not a dare</h3><p>Big Send is a cartoon video game. In real life, "run it straight" style collisions have caused serious brain injuries and a death. Please play it on your phone, not in the backyard.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>© 2026 Traffic Jam Studios. Operated by Peter Lawrence Quinn, Gold Coast, Queensland, Australia. ABN 16 012 610 916.</span>
+ <span><a href="bigsend-privacy.html">Big Send privacy policy</a> · <a href="mailto:trafficjamstudios123@gmail.com">trafficjamstudios123@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
