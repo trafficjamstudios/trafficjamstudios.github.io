@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lost Kingdom 3D | Traffic Jam Studios</title>
+<meta name="description" content="The Lost Kingdom 3D is a free 3D adventure platformer for kids and families. Run, jump and swim with Kaia through 10 kingdoms and 50 stages, beat 10 epic bosses and bring the kingdom back.">
+<link rel="icon" href="img/lostkingdom3d-favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url(fonts/ArchivoBlack-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Medium.ttf) format('truetype');font-weight:400 600;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Bold.ttf) format('truetype');font-weight:700 900;font-display:swap}
+:root{--jungle:#0f3324;--card:#164532;--ink:#f3fbf2;--muted:#bfe0c6;--gold:#ffd23f;--orange:#f08a1c;--teal:#17b3a3;--deep:#0b2a6e}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--jungle)}
+a{color:inherit}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Archivo Black',sans-serif;font-size:19px}
+.brand img{width:38px;height:38px;border-radius:10px}
+nav{display:flex;gap:18px;font-weight:700;font-size:15px}nav a{text-decoration:none}
+.hero{background:linear-gradient(180deg,#5cc6ff,#8fdcff 55%,#2ab7cf);color:#14213d;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero img.icon{width:96px;height:96px;border-radius:24px;box-shadow:0 8px 0 rgba(0,0,0,.2)}
+.hero h1{font-size:clamp(42px,7vw,72px);color:var(--gold);-webkit-text-stroke:2px #4a2410;text-shadow:0 5px 0 #4a2410;margin:16px 0 6px}
+.hero p{font-size:19px;max-width:520px;margin:14px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#14213d;font-family:'Archivo Black',sans-serif;font-size:18px;padding:14px 24px;border-radius:16px;text-decoration:none;box-shadow:0 6px 0 #c99a00}
+.btn small{font-family:Poppins,sans-serif;font-weight:700;font-size:13px;background:#14213d;color:#fff;border-radius:999px;padding:2px 10px}
+.screen{width:100%;display:block;border-radius:22px;border:8px solid #10261b;box-shadow:0 26px 50px rgba(5,30,20,.45);transform:rotate(-1.5deg)}
+.grass{height:26px;background:repeating-linear-gradient(90deg,#5ccc3c 0 40px,#4fba33 40px 80px);border-bottom:10px solid #b0703c}
+section{padding:64px 0}
+.sec-head h2{font-size:clamp(28px,4vw,40px);color:var(--gold)}
+.sec-head p{color:var(--muted);margin:10px 0 30px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.shots img{width:100%;border-radius:18px;display:block;box-shadow:0 8px 0 rgba(0,0,0,.3)}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat{background:var(--card);border-radius:22px;padding:22px}
+.feat b{font-size:30px;display:block;line-height:1;margin-bottom:10px}
+.feat h3{font-size:20px;margin-bottom:6px;color:var(--gold)}
+.feat p{margin:0;color:var(--muted);font-size:16px}
+.safe{background:#1d5a40;border-radius:22px;padding:22px 26px}
+.safe h3{font-size:20px;margin-bottom:6px;color:var(--gold)}
+.safe p{margin:0;color:var(--muted)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}footer a{font-weight:700}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.screen{transform:none}.features{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.features,.shots{grid-template-columns:1fr}nav{gap:12px;font-size:14px}.brand span{display:none}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="index.html"><img src="img/icon.png" alt=""><span>Traffic Jam Studios</span></a>
+ <nav><a href="index.html#games">Games</a><a href="lostkingdom3d-privacy.html">Privacy</a><a href="mailto:trafficjamstudios123@gmail.com">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <div>
+  <img class="icon" src="img/lostkingdom3d-icon.png" alt="The Lost Kingdom 3D app icon">
+  <h1>The Lost Kingdom 3D</h1>
+  <p>The Lost Kingdom, rebuilt in full 3D. Run, jump and swim with Kaia through 10 kingdoms, from sunny beaches to the Dark Fortress. Collect Sun Shards, find hidden relics, face 10 giant bosses and bring the kingdom back.</p>
+  <a class="btn" href="#">The Lost Kingdom 3D <small>Coming soon to Google Play</small></a>
+ </div>
+ <img class="screen" src="img/lostkingdom3d-1.jpg" alt="Kaia on the beach in Sunreef Shores, in 3D">
+</div></div>
+<div class="grass" aria-hidden="true"></div>
+
+<section><div class="wrap">
+ <div class="sec-head"><h2>10 kingdoms to explore</h2><p>Sunreef Shores, the Lost Jungle, the Desert, Frozen, Haunted, Volcanic, Underwater and Sky Kingdoms, the Dark Fortress and the Final Kingdom.</p></div>
+ <div class="shots">
+  <img src="img/lostkingdom3d-2.jpg" alt="The Frozen Kingdom, with a frozen lake" loading="lazy">
+  <img src="img/lostkingdom3d-3.jpg" alt="The Volcanic Kingdom's lava fields" loading="lazy">
+  <img src="img/lostkingdom3d-4.jpg" alt="Kaia swimming in the Underwater Kingdom" loading="lazy">
+  <img src="img/lostkingdom3d-5.jpg" alt="The Final Kingdom with its circling void orbs" loading="lazy">
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2>What's inside</h2></div>
+ <div class="features">
+  <div class="feat"><b>🗺️</b><h3>50 stages in full 3D</h3><p>Five stages in every kingdom, with real 3D worlds, weather, water and lighting.</p></div>
+  <div class="feat"><b>👑</b><h3>10 epic bosses</h3><p>A giant crab king, a jaguar, a dune serpent, a frost owl, a lava titan and more, each with its own attacks.</p></div>
+  <div class="feat"><b>💎</b><h3>Sun Shards and relics</h3><p>Collect shards to spend in the Store and hunt for hidden relics in every stage.</p></div>
+  <div class="feat"><b>🛡️</b><h3>The Store</h3><p>Shell Shields, Heart Fruit, Wave Shots and extra lives for the tricky stages.</p></div>
+  <div class="feat"><b>🎁</b><h3>Daily chest</h3><p>Come back each day for a free treasure chest. Seven days in a row brings the best prize.</p></div>
+  <div class="feat"><b>📶</b><h3>Plays offline</h3><p>No account and no Wi-Fi needed. Progress is saved on your device.</p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="safe"><h3>Made for kids and families</h3><p>No chat, no accounts and no in-app purchases. Ads are set to child-directed and suitable for all ages, and reward videos are always optional. See the <a href="lostkingdom3d-privacy.html" style="color:#fff;font-weight:700">privacy policy</a>.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>© 2026 Traffic Jam Studios. Operated by Peter Lawrence Quinn, Gold Coast, Queensland, Australia. ABN 16 012 610 916.</span>
+ <span><a href="lostkingdom3d-privacy.html">The Lost Kingdom 3D privacy policy</a> · <a href="mailto:trafficjamstudios123@gmail.com">trafficjamstudios123@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
