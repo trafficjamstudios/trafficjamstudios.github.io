@@ -34,6 +34,7 @@ li{margin:4px 0}
 <ul>
  <li>GAMEGROW only connects to accounts owned by Traffic Jam Studios.</li>
  <li>It uploads a video to YouTube only when the studio has approved that video, and uploads it as private first.</li>
+ <li>It sends a video to TikTok only when the studio has approved it, as a draft the studio finishes in the TikTok app.</li>
  <li>Everything it stores stays on the studio's own computer. There is no GAMEGROW server or cloud database.</li>
  <li>We do not sell, share or transfer any data, and we do not use it for advertising.</li>
 </ul>
@@ -47,11 +48,19 @@ li{margin:4px 0}
 <p>The sign-in tokens Google returns are stored encrypted on the studio's computer and are used only for those two purposes. GAMEGROW does not read, store or upload anyone else's data, and it never posts anything without the studio's approval.</p>
 <p>GAMEGROW's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google's handling of your information is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
+<h2>TikTok data</h2>
+<p>When the studio connects its TikTok account, GAMEGROW asks TikTok for two permissions:</p>
+<ul>
+ <li><strong>Basic profile</strong> (<code>user.info.basic</code>), so GAMEGROW can show which TikTok account is connected.</li>
+ <li><strong>Upload videos as drafts</strong> (<code>video.upload</code>), so GAMEGROW can send a video the studio has approved to the studio's own TikTok inbox. The studio then reviews and posts it in the TikTok app.</li>
+</ul>
+<p>TikTok tokens are stored encrypted on the studio's computer, are used only for those two purposes, and are deleted when the studio disconnects TikTok in GAMEGROW. Access can also be removed in the TikTok app under Settings and privacy &rarr; Security &rarr; Manage app permissions.</p>
+
 <h2>Other information</h2>
 <p>GAMEGROW keeps the studio's own marketing notes, game descriptions, images, videos and post drafts in a local database on the studio's computer. This information is never sent to us or anyone else, except for the specific posts the studio chooses to publish to its own accounts.</p>
 
 <h2>Removing access</h2>
-<p>The studio can disconnect YouTube at any time in GAMEGROW, which deletes the stored tokens. Access can also be removed from the Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>The studio can disconnect YouTube or TikTok at any time in GAMEGROW, which deletes the stored tokens. Access can also be removed from the Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
 <h2>Security</h2>
 <p>Connections to Google are encrypted in transit, and stored tokens are encrypted on the studio's computer.</p>
