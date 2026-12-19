@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUINSTAND: Zombie Shooter | Traffic Jam Studios</title>
+<meta name="description" content="RUINSTAND is a third-person zombie shooter for phones. Hold your last stand across 5 worlds with 9 guns, huge bosses, day and night, daily rewards and saves every wave.">
+<link rel="icon" href="img/ruinstand-favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url(fonts/ArchivoBlack-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Medium.ttf) format('truetype');font-weight:400 600;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/Poppins-Bold.ttf) format('truetype');font-weight:700 900;font-display:swap}
+:root{--maroon:#120707;--card:#241010;--ink:#efe7d8;--muted:#c9b5a8;--hot:#efe7d8;--red:#b81d14;--turf:#2f7a2b;--deep:#0a0505}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--maroon)}
+a{color:inherit}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Archivo Black',sans-serif;font-size:19px}
+.brand img{width:38px;height:38px;border-radius:10px}
+nav{display:flex;gap:18px;font-weight:700;font-size:15px}nav a{text-decoration:none}
+.hero{background:radial-gradient(circle at 70% 40%,#5a0d08,#200807 55%,#0a0303);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:60px;padding-bottom:70px}
+.hero img.icon{width:96px;height:96px;border-radius:24px;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(46px,8vw,84px);color:var(--hot);text-shadow:4px 4px 0 var(--red),8px 8px 0 rgba(0,0,0,.35);letter-spacing:1px;margin:18px 0 6px}
+.hero p{font-size:19px;max-width:520px;color:var(--muted);margin:14px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:'Archivo Black',sans-serif;font-size:18px;padding:14px 24px;border-radius:16px;text-decoration:none;box-shadow:0 6px 0 #5a0b07}
+.btn small{font-family:Poppins,sans-serif;font-weight:700;font-size:13px;background:var(--maroon);color:#fff;border-radius:999px;padding:2px 10px}
+.phone{width:min(290px,80%);margin:0 auto;display:block;border-radius:34px;border:10px solid #0c0406;box-shadow:0 30px 60px rgba(0,0,0,.55);transform:rotate(3deg)}
+.turf{height:10px;background:var(--red)}
+section{padding:64px 0}
+.sec-head h2{font-size:clamp(28px,4vw,40px);color:var(--hot)}
+.sec-head p{color:var(--muted);margin:10px 0 30px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.shots img{width:100%;border-radius:20px;display:block;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat{background:var(--card);border-radius:22px;padding:22px}
+.feat b{font-size:30px;display:block;line-height:1;margin-bottom:10px}
+.feat h3{font-size:20px;margin-bottom:6px;color:var(--hot)}
+.feat p{margin:0;color:var(--muted);font-size:16px}
+.safe{background:#3a1a12;border-radius:22px;padding:22px 26px;color:var(--ink)}
+.safe h3{font-size:20px;margin-bottom:6px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}footer a{font-weight:700}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.phone{width:230px;transform:none}.shots{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.features{grid-template-columns:1fr}nav{gap:12px;font-size:14px}.brand span{display:none}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="index.html"><img src="img/icon.png" alt=""><span>Traffic Jam Studios</span></a>
+ <nav><a href="index.html#games">Games</a><a href="ruinstand-privacy.html">Privacy</a><a href="mailto:trafficjamstudios123@gmail.com">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <div>
+  <img class="icon" src="img/ruinstand-icon.png" alt="RUINSTAND app icon">
+  <h1>RUINSTAND&trade;</h1>
+  <p>The city fell in one night. You didn't. A third-person zombie shooter for phones: hold the line wave after wave, scavenge guns from the dead and fight through five worlds to the monster at the end of each one.</p>
+  <a class="btn" href="#">RUINSTAND <small>Coming soon to Google Play</small></a>
+ </div>
+ <img class="phone" src="img/ruinstand-tall.jpg" alt="RUINSTAND gameplay: the survivor aiming down a dark city street at a zombie horde">
+</div></div>
+<div class="turf" aria-hidden="true"></div>
+
+<section><div class="wrap">
+ <div class="sec-head"><h2>Hold your last stand</h2><p>Zombie shooter action built for touch, with aim assist, a left-handed layout and gamepad support.</p></div>
+ <div class="shots">
+  <img src="img/ruinstand-1.jpg" alt="A zombie horde coming down City Street at night" loading="lazy">
+  <img src="img/ruinstand-2.jpg" alt="Final boss fight against the Butcher King" loading="lazy">
+  <img src="img/ruinstand-3.jpg" alt="Fog and broken lights at St. Mercy Hospital" loading="lazy">
+  <img src="img/ruinstand-4.jpg" alt="Rain and cranes at Blackwater Docks" loading="lazy">
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2>What's inside</h2></div>
+ <div class="features"><div class="feat"><b>🧟</b><h3>5 deadly worlds</h3><p>City Street, Highway Gas Station, St. Mercy Hospital, Fort Raven and Blackwater Docks, each with its own twist.</p></div><div class="feat"><b>🔫</b><h3>9 guns, 1 backpack</h3><p>M4, shotgun, SMG, AK-47, double barrel, LMG, sniper, grenade launcher and minigun. Everything you pick up stays in your pack.</p></div><div class="feat"><b>💀</b><h3>Bosses that fight back</h3><p>The Butcher, the Screamer, the Juggernaut, and a final boss at the end of every world.</p></div><div class="feat"><b>🌗</b><h3>Day and night</h3><p>Each stretch starts in the dark, the sun climbs, and night falls again for the boss.</p></div><div class="feat"><b>💾</b><h3>Saves every wave</h3><p>Stop any time and carry on later, right where you left off.</p></div><div class="feat"><b>🎁</b><h3>Daily rewards</h3><p>Come back each day for guns, grenades and revive tokens. Optional reward videos only.</p></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>© 2026 Traffic Jam Studios. RUINSTAND™ is a trade mark of Traffic Jam Studios. Operated by Peter Lawrence Quinn, Gold Coast, Queensland, Australia. ABN 16 012 610 916.</span>
+ <span><a href="ruinstand-privacy.html">RUINSTAND privacy policy</a> · <a href="mailto:trafficjamstudios123@gmail.com">trafficjamstudios123@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
